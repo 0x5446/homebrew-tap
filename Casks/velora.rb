@@ -1,6 +1,6 @@
 cask "velora" do
   version "2.0.0"
-  sha256 :no_check # Replace with SHA256 from SHA256SUMS.txt on each v2.x GitHub Release
+  sha256 "bc9ca48e12a6e27ddc7f46b1813e83a8a0cbfda24dfe5612e9ca5f3aeda44594"
 
   url "https://github.com/0x5446/velora/releases/download/v#{version}/Velora-#{version}-arm64.dmg",
       verified: "github.com/0x5446/velora/"
