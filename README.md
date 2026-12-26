@@ -1,15 +1,12 @@
-# Homebrew Tap for Velora
+# homebrew-tap
 
-Official Homebrew tap for [Velora](https://github.com/0x5446/velora) — 100% on-device voice dictation, polishing, and translation for Apple Silicon macOS.
+Official Homebrew tap for macOS apps by `0x5446`.
 
-## Install
-
-```bash
-brew install --cask 0x5446/velora/velora
-```
-
-## Uninstall (including local models & preferences)
+## Install Velora 2.0
 
 ```bash
-brew uninstall --zap velora
+brew install --cask 0x5446/tap/velora
 ```
+
+- Website: https://velora.novabox.ai
+- Source: https://github.com/0x5446/velora
