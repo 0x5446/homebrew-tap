@@ -1,6 +1,6 @@
 cask "velora" do
-  version "2.1.2"
-  sha256 "f6d99bd24bcdb3f62b5b042ac9bad030cac22d4cd1db1e71df3aa01f05d4abd7"
+  version "2.1.3"
+  sha256 "3b612ca52f3a76a1502eac5610bb75bf54414af7c82c77469df92ed93bcf6597"
 
   url "https://github.com/0x5446/velora/releases/download/v#{version}/Velora-#{version}-arm64.dmg"
   name "Velora"
