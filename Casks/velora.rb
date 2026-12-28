@@ -1,6 +1,6 @@
 cask "velora" do
-  version "2.2.3"
-  sha256 "ce8aa355503bc59f366b8fdcbc813fba3a0a6f1f66bb24c6521658a22a811363"
+  version "2.2.4"
+  sha256 "4f04f6ed08bf70dec6b44bd57e3a2fe9bb04e1c9f746cc41f245051ce39a368e"
 
   url "https://github.com/0x5446/velora/releases/download/v#{version}/Velora-#{version}-arm64.dmg"
   name "Velora"
@@ -12,7 +12,7 @@ cask "velora" do
     strategy :github_latest
   end
 
-  auto_updates false
+  auto_updates true
   depends_on macos: :sonoma
   depends_on arch: :arm64
 
