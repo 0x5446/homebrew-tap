@@ -9,4 +9,4 @@ brew install --cask 0x5446/tap/velora
 ```
 
 - Website: https://velora.novabox.ai
-- Source: https://github.com/0x5446/velora
+- Releases & Issues: https://github.com/0x5446/velora-releases
